@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad | Privacy Policy — Demon Falls</title>
+    <meta name="description" content="Política de Privacidad oficial para Demon Falls en Microsoft Store (Windows 10/11 x64).">
+    <style>
+        :root {
+            --bg-color: #0b0d13;
+            --card-bg: #141824;
+            --card-border: #1f273d;
+            --text-primary: #e6edf3;
+            --text-secondary: #9aa4b2;
+            --accent-cyan: #00e5ff;
+            --accent-amber: #ffaa00;
+            --accent-green: #00e676;
+            --code-bg: #1c2333;
+            --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: var(--font-family);
+            line-height: 1.65;
+            padding: 24px 16px;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 32px 20px;
+            background: linear-gradient(180deg, #161c2e 0%, #101422 100%);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            margin-bottom: 24px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+        }
+
+        .app-badge {
+            display: inline-block;
+            background: rgba(0, 229, 255, 0.12);
+            color: var(--accent-cyan);
+            border: 1px solid var(--accent-cyan);
+            border-radius: 6px;
+            padding: 4px 12px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .meta-info {
+            color: var(--accent-amber);
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .lang-btn {
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: var(--text-secondary);
+            padding: 8px 18px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn.active, .lang-btn:hover {
+            color: #ffffff;
+            background-color: #1f2a44;
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 10px rgba(0, 229, 255, 0.25);
+        }
+
+        .policy-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            color: var(--accent-cyan);
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--card-border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: #ffffff;
+            margin: 18px 0 8px 0;
+        }
+
+        p {
+            color: var(--text-primary);
+            margin-bottom: 14px;
+            font-size: 0.98rem;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 16px;
+        }
+
+        li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 10px;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        li strong {
+            color: #ffffff;
+        }
+
+        li::before {
+            content: "▹";
+            position: absolute;
+            left: 4px;
+            color: var(--accent-cyan);
+            font-size: 1.1rem;
+            line-height: 1.4;
+        }
+
+        .highlight-box {
+            background-color: rgba(0, 230, 118, 0.08);
+            border-left: 4px solid var(--accent-green);
+            border-radius: 4px;
+            padding: 14px 18px;
+            margin: 16px 0;
+            color: #d1fae5;
+            font-size: 0.95rem;
+        }
+
+        .highlight-box strong {
+            color: var(--accent-green);
+        }
+
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 0.92rem;
+        }
+
+        .info-table th, .info-table td {
+            padding: 10px 14px;
+            text-align: left;
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .info-table th {
+            background-color: #1a2033;
+            color: var(--accent-cyan);
+            font-weight: 600;
+        }
+
+        .info-table td {
+            color: var(--text-secondary);
+        }
+
+        .info-table td strong {
+            color: var(--text-primary);
+        }
+
+        code {
+            background-color: var(--code-bg);
+            color: var(--accent-amber);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.88rem;
+            font-family: Consolas, Monaco, "Courier New", monospace;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 0 12px 0;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--card-border);
+        }
+
+        footer a {
+            color: var(--accent-cyan);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .lang-section {
+            display: block;
+        }
+
+        .lang-section.hidden {
+            display: none;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.6rem; }
+            .policy-card { padding: 20px 16px; }
+            .info-table th, .info-table td { padding: 8px 10px; font-size: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="app-badge">Microsoft Store Compliance</div>
+        <h1>Política de Privacidad · Privacy Policy</h1>
+        <div class="meta-info">
+            Aplicación: <strong>Demon Falls</strong> | Plataforma: <strong>Windows 10/11 (x64)</strong> | Desarrollador: <strong>DemonioApps</strong>
+        </div>
+        <p style="margin-top: 8px; font-size: 0.85rem; color: var(--text-secondary);">
+            Fecha de entrada en vigor / Effective Date: 26 de Noviembre de 2026
+        </p>
+
+        <div class="lang-switch">
+            <button class="lang-btn active" id="btn-es" onclick="switchLanguage('es')">Español (ES)</button>
+            <button class="lang-btn" id="btn-en" onclick="switchLanguage('en')">English (EN)</button>
+        </div>
+    </header>
+
+    <!-- ======================================================== -->
+    <!--                   SECCIÓN EN ESPAÑOL                     -->
+    <!-- ======================================================== -->
+    <main id="section-es" class="lang-section">
+
+        <section class="policy-card">
+            <h2>1. Resumen y Principio Fundamental de Privacidad</h2>
+            <div class="highlight-box">
+                <strong>Cero Recopilación de Datos Personales:</strong> Demon Falls está diseñada bajo un principio estricto de privacidad desde el diseño (Privacy by Design). La aplicación <strong>NO recopila, NO almacena en servidores propios, NO transmite ni vende ninguna información personal identificable</strong> de sus usuarios.
+            </div>
+            <p>
+                Esta Política de Privacidad describe cómo <strong>Demon Falls</strong> (en adelante, "la Aplicación"), desarrollada por <strong>DemonioApps</strong> y distribuida a través de <strong>Microsoft Store</strong> para Windows 10 y Windows 11 (x64), trata los datos locales en tu equipo.
+            </p>
+            <p>
+                La Aplicación es un reproductor multi-consola, sintetizador SoundFont 2, visualizador de notas en cascada acelerado por DirectX 12 y piano virtual interactivo. Todo el procesamiento de audio, pre-parseo MIDI y renderizado gráfico ocurre de forma 100% local en tu PC, sin conexión a servidores propietarios ni cuentas de usuario.
+            </p>
+        </section>
+
+        <section class="policy-card">
+            <h2>2. Datos Personales, Cuentas y Telemetría</h2>
+            <ul>
+                <li><strong>Sin cuentas ni servidores propios:</strong> No solicitamos registro, correo electrónico, nombre, contraseña ni autenticación externa.</li>
+                <li><strong>Sin publicidad ni rastreadores:</strong> La Aplicación no incluye SDKs de publicidad, redes de anuncios, perfilamiento comercial ni herramientas de analítica o telemetría de terceros.</li>
+                <li><strong>Sin recopilación oculta en segundo plano:</strong> La Aplicación no accede ni transmite archivos personales que tú no selecciones explícitamente para reproducir.</li>
+            </ul>
+        </section>
+
+        <section class="policy-card">
+            <h2>3. Procesamiento 100% Local de Archivos y Dispositivos MIDI USB</h2>
+            <p>
+                Toda la actividad musical y de archivos permanece estrictamente dentro de tu PC con Windows:
+            </p>
+            <table class="info-table">
+                <thead>
+                    <tr>
+                        <th>Recurso Local</th>
+                        <th>Finalidad Técnica Exclusiva</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Archivos del Usuario</strong><br>(<code>.mid</code>, <code>.midi</code>, <code>.sf2</code>, formatos retro)</td>
+                        <td>
+                            Los archivos y carpetas que seleccionas voluntariamente mediante los diálogos nativos de Windows se leen localmente en memoria para decodificar notas, construir la cascada visual y sintetizar audio. Sus rutas se guardan solo localmente en tus listas de reproducción.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dispositivos MIDI USB (<code>WinMM</code>)</strong></td>
+                        <td>
+                            Si conectas un teclado o controlador MIDI por USB, la Aplicación escucha los eventos de notas en tiempo real mediante la API local <code>WinMM</code> de Windows únicamente para iluminar el piano virtual y generar sonido en tu equipo. Ningún evento MIDI sale de tu computadora.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Almacenamiento Local</strong><br>(<code>%LOCALAPPDATA%\DemonFalls</code>)</td>
+                        <td>
+                            Las preferencias de usuario (<code>settings.ini</code>, <code>imgui.ini</code>), listas guardadas (<code>data/*.cfg</code>), caché compilada de shaders DirectX 12 y registros locales de diagnóstico ante fallos (<code>logs/</code>) se almacenan exclusivamente en <code>%LOCALAPPDATA%\DemonFalls</code>.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="policy-card">
+            <h2>4. Compras, Licencias y Servicios de Microsoft Store</h2>
+            <ul>
+                <li>
+                    <strong>Microsoft Corporation (<code>Windows.Services.Store</code>):</strong> Cualquier adquisición de la Aplicación, validación de licencia o compra dentro de la tienda es procesada exclusivamente por Microsoft Corporation a través de Microsoft Store y las APIs oficiales de <code>Windows.Services.Store</code>.
+                </li>
+                <li>
+                    <strong>Sin acceso a datos financieros:</strong> <strong>DemonioApps</strong> no recopila, no procesa ni tiene acceso a números de tarjeta, datos bancarios, direcciones de facturación ni credenciales de tu cuenta Microsoft. El tratamiento de pagos y diagnósticos de la plataforma se rige por la <a href="https://privacy.microsoft.com/" target="_blank" rel="noopener" style="color: var(--accent-cyan);">Declaración de Privacidad de Microsoft</a>.
+                </li>
+            </ul>
+        </section>
+
+        <section class="policy-card">
+            <h2>5. Privacidad de Menores y Control Total del Usuario</h2>
+            <p>
+                Dado que Demon Falls no recopila ni transmite información personal, no recopila deliberadamente datos de menores de edad. Puedes inspeccionar o eliminar todos tus datos locales en cualquier momento abriendo la carpeta <code>%LOCALAPPDATA%\DemonFalls</code> (accesible directamente desde el panel de Configuración de la Aplicación) o desinstalando la Aplicación.
+            </p>
+        </section>
+
+        <section class="policy-card">
+            <h2>6. Actualizaciones y Contacto</h2>
+            <p>
+                Podemos actualizar esta Política de Privacidad para reflejar mejoras técnicas o requisitos normativos. La versión vigente estará publicada siempre en esta URL.
+            </p>
+            <ul>
+                <li><strong>Aplicación:</strong> Demon Falls (Windows 10/11 x64 — Microsoft Store)</li>
+                <li><strong>Desarrollador:</strong> DemonioApps</li>
+                <li><strong>Correo de Contacto / Soporte:</strong> <code>demonio.apps@gmail.com</code></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- ======================================================== -->
+    <!--                   ENGLISH SECTION                        -->
+    <!-- ======================================================== -->
+    <main id="section-en" class="lang-section hidden">
+
+        <section class="policy-card">
+            <h2>1. Summary and Fundamental Privacy Principle</h2>
+            <div class="highlight-box">
+                <strong>Zero Personal Data Collection:</strong> Demon Falls is engineered under a strict Privacy-by-Design principle. The application <strong>DOES NOT collect, store on proprietary servers, transmit, or sell any Personally Identifiable Information (PII)</strong>.
+            </div>
+            <p>
+                This Privacy Policy explains how <strong>Demon Falls</strong> ("the Application"), developed by <strong>DemonioApps</strong> and distributed through the <strong>Microsoft Store</strong> for Windows 10 and Windows 11 (x64), handles local data on your computer.
+            </p>
+            <p>
+                The Application is a multi-console audio player, SoundFont 2 synthesizer, DirectX 12 accelerated falling-notes visualizer, and interactive virtual piano. All audio synthesis, MIDI pre-parsing, and graphics rendering execute 100% locally on your PC, without proprietary backend servers or user accounts.
+            </p>
+        </section>
+
+        <section class="policy-card">
+            <h2>2. Personal Data, Accounts, and Telemetry</h2>
+            <ul>
+                <li><strong>No accounts or proprietary servers:</strong> We do not require sign-ups, email addresses, names, passwords, or external authentication.</li>
+                <li><strong>No advertising or trackers:</strong> The Application contains zero third-party advertising SDKs, ad networks, behavioral profiling, or analytics trackers.</li>
+                <li><strong>No silent background scanning:</strong> The Application only accesses files or folders that you explicitly choose to open or add to your playlists.</li>
+            </ul>
+        </section>
+
+        <section class="policy-card">
+            <h2>3. 100% Local Processing &amp; USB MIDI Devices</h2>
+            <p>
+                All music playback, synthesis, and configuration data remain strictly on your Windows PC:
+            </p>
+            <table class="info-table">
+                <thead>
+                    <tr>
+                        <th>Local Resource</th>
+                        <th>Exclusive Technical Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>User Files</strong><br>(<code>.mid</code>, <code>.midi</code>, <code>.sf2</code>, retro formats)</td>
+                        <td>
+                            Files and folders you voluntarily select via native Windows file dialogs are read locally in memory to decode notes, render the waterfall display, and synthesize audio. Playlist references are stored locally only.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>USB MIDI Controllers (<code>WinMM</code>)</strong></td>
+                        <td>
+                            When you connect a USB MIDI keyboard or controller, the Application listens to live MIDI input via the local Windows <code>WinMM</code> API solely to drive the virtual piano and real-time audio synthesis on your device. No MIDI data leaves your PC.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Local Storage</strong><br>(<code>%LOCALAPPDATA%\DemonFalls</code>)</td>
+                        <td>
+                            User preferences (<code>settings.ini</code>, <code>imgui.ini</code>), saved playlists (<code>data/*.cfg</code>), compiled DirectX 12 shader cache, and local crash diagnostic logs (<code>logs/</code>) are stored exclusively inside <code>%LOCALAPPDATA%\DemonFalls</code>.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="policy-card">
+            <h2>4. Purchases, Licensing, and Microsoft Store Services</h2>
+            <ul>
+                <li>
+                    <strong>Microsoft Corporation (<code>Windows.Services.Store</code>):</strong> Any store acquisition, license verification, or in-app transaction is handled exclusively by Microsoft Corporation via the Microsoft Store and official <code>Windows.Services.Store</code> APIs.
+                </li>
+                <li>
+                    <strong>No access to financial information:</strong> <strong>DemonioApps</strong> does not collect, process, or have access to credit card numbers, banking details, billing addresses, or Microsoft account credentials. Payment and platform diagnostic handling are governed by the <a href="https://privacy.microsoft.com/" target="_blank" rel="noopener" style="color: var(--accent-cyan);">Microsoft Privacy Statement</a>.
+                </li>
+            </ul>
+        </section>
+
+        <section class="policy-card">
+            <h2>5. Children's Privacy &amp; Full User Control</h2>
+            <p>
+                Because Demon Falls never collects or transmits personal information, we do not knowingly collect data from children. You may inspect or delete all locally stored application files at any time by opening <code>%LOCALAPPDATA%\DemonFalls</code> (also accessible directly from the Application's Settings window) or by uninstalling the Application.
+            </p>
+        </section>
+
+        <section class="policy-card">
+            <h2>6. Updates and Contact Information</h2>
+            <p>
+                We may update this Privacy Policy periodically to reflect technical improvements or compliance requirements. The current version is always available at this URL.
+            </p>
+            <ul>
+                <li><strong>Application:</strong> Demon Falls (Windows 10/11 x64 — Microsoft Store)</li>
+                <li><strong>Developer:</strong> DemonioApps</li>
+                <li><strong>Support / Privacy Email:</strong> <code>demonio.apps@gmail.com</code></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DemonioApps · Demon Falls. All rights reserved.</p>
+        <p style="margin-top: 4px;">
+            Hosted publicly with SSL on <a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages</a>
+        </p>
+    </footer>
+</div>
+
+<script>
+    function switchLanguage(lang) {
+        const esSection = document.getElementById('section-es');
+        const enSection = document.getElementById('section-en');
+        const btnEs = document.getElementById('btn-es');
+        const btnEn = document.getElementById('btn-en');
+
+        if (lang === 'es') {
+            esSection.classList.remove('hidden');
+            enSection.classList.add('hidden');
+            btnEs.classList.add('active');
+            btnEn.classList.remove('active');
+            document.documentElement.lang = 'es';
+        } else {
+            esSection.classList.add('hidden');
+            enSection.classList.remove('hidden');
+            btnEs.classList.remove('active');
+            btnEn.classList.add('active');
+            document.documentElement.lang = 'en';
+        }
+    }
+</script>
+
+</body>
+</html>
